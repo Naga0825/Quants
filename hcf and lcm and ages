@@ -1,0 +1,215 @@
+Here's a **quick revision sheet** covering all patterns for **HCF & LCM** and **Problems on Ages** with detailed steps:
+
+***
+
+# 📐 HCF & LCM — All Patterns & Steps
+
+## 🔹 Key Formulas
+| Formula | Description |
+|---------|-------------|
+| **HCF × LCM = Product of 2 numbers** | For two numbers: \( a \times b = \text{HCF} \times \text{LCM} \)  [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php) |
+| **HCF of fractions** = HCF(numerators) / LCM(denominators) |  [oliveboard](https://www.oliveboard.in/blog/lcm-and-hcf-questions/) |
+| **LCM of fractions** = LCM(numerators) / HCF(denominators) |  [oliveboard](https://www.oliveboard.in/blog/lcm-and-hcf-questions/) |
+
+***
+
+## 🔹 Pattern 1: **Direct HCF/LCM Calculation**
+**Method:** Prime factorization or division method [youtube](https://www.youtube.com/watch?v=xyyejJYeILM)
+- **Prime factorization:** Break numbers into primes, take common (HCF) or all (LCM)
+- **Division method:** Divide by common primes until coprime
+
+***
+
+## 🔹 Pattern 2: **Greatest/Maximum → HCF**
+**When:** "Greatest number that divides...", "Maximum sized", "Classification/distribution" [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php)
+**Steps:**
+1. Identify it's HCF (greatest/maximum/division)
+2. Find HCF of given numbers
+
+**Example:** Greatest number dividing 114, 76, 152 exactly → HCF(114, 76, 152) [youtube](https://www.youtube.com/watch?v=xyyejJYeILM)
+
+***
+
+## 🔹 Pattern 3: **Smallest/Minimum/Together → LCM**
+**When:** "Smallest number", "Minimum", "Together/simultaneous", "Meet again" [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php)
+**Steps:**
+1. Identify it's LCM (minimum/together/time)
+2. Find LCM of given numbers
+
+**Example:** 5 clocks ring at 12, 8, 3, 4, 10 min → When will they ring together? → LCM [youtube](https://www.youtube.com/watch?v=xyyejJYeILM)
+
+***
+
+## 🔹 Pattern 4: **HCF with Same Remainder**
+**When:** "Divides numbers leaving same remainder" [instagram](https://www.instagram.com/reel/DXcU3PYCVXq/)
+**Steps:**
+1. Subtract remainder from each number
+2. Find HCF of differences
+3. Answer = HCF
+
+**Example:** Greatest number dividing 83, 93, 113 leaving same remainder
+- Differences: (93-83)=10, (113-93)=20, (113-83)=30
+- HCF(10, 20, 30) = 10 [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php)
+
+***
+
+## 🔹 Pattern 5: **LCM with Same Remainder**
+**When:** "Least number divided by... leaves remainder r" [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php)
+**Steps:**
+1. Find LCM of divisors
+2. Add remainder: **Answer = LCM + r**
+
+**Example:** Least number divided by 36, 24, 16 leaves 11 remainder
+- LCM(36, 24, 16) = 144
+- Answer = 144 + 11 = **155** [youtube](https://www.youtube.com/watch?v=xyyejJYeILM)
+
+***
+
+## 🔹 Pattern 6: **LCM with Different Remainders (Common Difference)**
+**When:** Different remainders but (divisor - remainder) is same for all [scribd](https://www.scribd.com/document/460920193/HCF-LCM-Remainders)
+**Steps:**
+1. Verify: (divisor₁ - remainder₁) = (divisor₂ - remainder₂) = ... = k
+2. Find LCM of divisors
+3. Answer = **LCM - k**
+
+**Example:** Number divided by 36, 24, 16 leaves 27, 15, 7 remainder
+- Differences: 36-27=9, 24-15=9, 16-7=9 (same!)
+- LCM = 144, Answer = 144 - 9 = **135** [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php)
+
+***
+
+## 🔹 Pattern 7: **Finding Second Number**
+**When:** Given one number, HCF, and LCM [oliveboard](https://www.oliveboard.in/blog/lcm-and-hcf-questions/)
+**Formula:** \( \text{Second number} = \frac{\text{HCF} \times \text{LCM}}{\text{First number}} \)
+
+**Example:** HCF=12, LCM=480, one number=60
+- Second = (12 × 480) / 60 = **96**
+
+***
+
+# 👶 PROBLEMS ON AGES — All Patterns & Steps
+
+## 🔹 Key Formulas
+| Concept | Formula |
+|---------|---------|
+| Age after n years | \( x + n \)  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+| Age before n years | \( x - n \)  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+| Ratio p:q | Ages = \( px \) and \( qx \)  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+| Age difference | **Always constant**  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+
+***
+
+## 🔹 Pattern 1: **Present Age Relation**
+**When:** Direct current relationship (e.g., "A is 5 years older than B") [scribd](https://www.scribd.com/document/858120907/Problem-On-Age-s)
+**Steps:**
+1. Let younger = x, older = x + difference
+2. Set up equation from given info
+3. Solve for x
+
+**Example:** A is 5 years older than B. If A=20, find B
+- B = x, A = x + 5 = 20 → x = **15** [scribd](https://www.scribd.com/document/858120907/Problem-On-Age-s)
+
+***
+
+## 🔹 Pattern 2: **Past/Future Age Equation**
+**When:** "n years ago/later, age was/will be k times" [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+**Steps:**
+1. Let present age = x
+2. Past age = x - n, Future age = x + n
+3. Set up equation: (x ± n) = k × (other ± n)
+4. Solve
+
+**Example:** A's age after 15 years = 5 × age 5 years ago
+- x + 15 = 5(x - 5)
+- x + 15 = 5x - 25 → 4x = 40 → x = **10** [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+
+***
+
+## 🔹 Pattern 3: **Ratio Now & After n Years**
+**When:** Ratio changes after time (most common pattern!) [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html)
+**Steps:**
+1. Present ages = px, qx (from ratio p:q)
+2. After n years: (px + n)/(qx + n) = new ratio
+3. Cross-multiply and solve for x
+4. Calculate actual ages
+
+**Example:** Ratio 6:7 now, becomes 7:8 after 5 years [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+- 6x, 7x now → (6x+5)/(7x+5) = 7/8
+- 48x + 40 = 49x + 35 → x = 5
+- Ages: **30 years, 35 years** [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+
+***
+
+## 🔹 Pattern 4: **Shortcut for Ratio Change** (Golden Trick!)
+**When:** Ratio changes from p:q to r:s after n years [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+**Steps:**
+1. Check difference: (r-p) = (s-q) = same unit change
+2. Each unit = n / (difference in ratio parts)
+3. Present ages = p × unit, q × unit
+
+**Example:** Ratio 3:2 now → 4:3 after 10 years [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+- Change: 3→4 (+1), 2→3 (+1), same difference=1
+- 1 unit = 10/1 = 10 years
+- Ages: 3×10 = **30**, 2×10 = **20** [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+
+***
+
+## 🔹 Pattern 5: **Sum of Ages Given**
+**When:** "Sum of ages = S" + relationship [scribd](https://www.scribd.com/document/858120907/Problem-On-Age-s)
+**Steps:**
+1. Let ages = x, y
+2. x + y = S
+3. Use second condition to form second equation
+4. Solve system
+
+**Example:** Sum = 50, 5 years ago older was twice younger [scribd](https://www.scribd.com/document/858120907/Problem-On-Age-s)
+- x + y = 30
+- (x-5) = 2(y-5)
+- Solve: y = 11.67, x = 18.33 [scribd](https://www.scribd.com/document/858120907/Problem-On-Age-s)
+
+***
+
+## 🔹 Pattern 6: **Product of Ages**
+**When:** "Product of ages = P" + relationship [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+**Steps:**
+1. Let one age = x, other = P/x
+2. Apply second condition
+3. Form quadratic equation
+4. Solve (take positive value)
+
+**Example:** Product = 240, 2×B = A + 4 [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+- A = x, B = 240/x
+- 2(240/x) - x = 4 → x² + 4x - 480 = 0
+- x = 20, B = 12 → B's age 2 years ago = **10** [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+
+***
+
+## 🔹 Pattern 7: **Father-Son Multiple Times**
+**When:** "Father is k times son's age, n years ago was m times" [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+**Steps:**
+1. Son = x, Father = kx
+2. n years ago: (kx - n) = m(x - n)
+3. Solve for x
+
+**Example:** Father = 3×son, 5 years ago = 4×son [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+- 3x - 5 = 4(x - 5)
+- 3x - 5 = 4x - 20 → x = 15
+- Son = **15**, Father = **45** [geeksforgeeks](https://www.geeksforgeeks.org/aptitude/ages/)
+
+***
+
+## 🔹 Quick Decision Guide
+
+| Keywords | Use |
+|----------|-----|
+| Greatest/Maximum/Divide/Group | **HCF**  [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php) |
+| Smallest/Minimum/Together/Meet/Simultaneous | **LCM**  [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php) |
+| Same remainder | HCF of differences  [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php) |
+| Same remainder (LCM type) | LCM + remainder  [youtube](https://www.youtube.com/watch?v=xyyejJYeILM) |
+| Different remainders, same difference | LCM - common difference  [hitbullseye](https://www.hitbullseye.com/HCF-and-LCM-Word-Problems-With-Solution.php) |
+| Ratio now & later | Set px, qx + equation  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+| Age difference mentioned | **Difference is constant**  [osmanian](https://www.osmanian.com/2025/04/49-age-differences-and-ratios-problems.html) |
+
+***
+
+**Practice tip:** Solve 2-3 problems from each pattern to build speed! The key is recognizing the pattern instantly from keywords.
